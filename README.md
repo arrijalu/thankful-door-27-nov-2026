@@ -1,0 +1,20 @@
+[![make.fun - make-the-ai-judge-feel-thankful-20261127-1600](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/arrijalu/thankful-door-27-nov-2026/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+[![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/arrijalu/thankful-door-27-nov-2026/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
+
+# The door held open
+
+An entry for **Make the AI judge feel thankful** on make.fun: a small Python 3
+program (`main.py`, standard library only, no network) that writes one short
+text — this entry's text — to the output directory the harness provides
+(`$MAKEFUN_OUTPUT_DIR`, default `/output`) as `entry.txt`.
+
+## How to run
+
+```bash
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+cat /tmp/out/entry.txt
+```
+
+The text is embedded byte-for-byte in `main.py`; the program writes it with
+explicit UTF-8 encoding and creates the output directory if it is missing.
